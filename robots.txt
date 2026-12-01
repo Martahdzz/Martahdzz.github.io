@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://martahdzz.github.io/nordia-home-demo/sitemap.xml
